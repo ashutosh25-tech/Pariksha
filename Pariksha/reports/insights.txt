@@ -1,0 +1,30 @@
+PARIKSHA - INSIGHTS SUMMARY
+========================================
+Attempts analysed : 131  (from 135 raw rows)
+Cleaning          : removed 4 duplicate attempts and 10 duplicate answers;
+                    filled 3 missing names and 6 missing times.
+
+Average score     : 64.2%   (median 66.7%, std 24.5)
+Middle 50%        : 50% to 80%
+Pass rate (>=40%) : 86.3%
+Avg time/question : 33.1 seconds
+Time vs score     : correlation +0.16
+
+Weakest topic     : OOP & Exceptions (50.7% correct)
+Strongest topic   : Python Basics (79.7% correct)
+
+Hardest questions:
+  Q605  27% correct  [Pandas & NumPy] What does df.groupby("topic")["score"].mean() give?
+  Q610  29% correct  [Pandas & NumPy] What does df[df["score"] > 50] do?
+  Q607  29% correct  [Pandas & NumPy] What does df.sort_values("score", ascending=False).head(3) return?
+  Q508  31% correct  [OOP & Exceptions] What does this code print?
+  Q210  38% correct  [Control Flow] pass and continue do exactly the same thing inside a loop.
+
+Top 5 students (best attempt):
+  1. Rohan Iyer           100.0%  (Control Flow)
+  2. Vivaan Malhotra      100.0%  (Python Basics)
+  3. Neha Singh           100.0%  (Data Structures)
+  4. Reyansh Das          100.0%  (Pandas & NumPy)
+  5. Harleen Mehta        100.0%  (Mixed)
+
+Advice: revise 'OOP & Exceptions' first, especially its hard questions.
